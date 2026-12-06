@@ -1,0 +1,34 @@
+.footer {
+    background-color: $contrast-bg-color;
+    padding: 100px 0 108px;
+    
+    &__container {
+        display: flex;
+        border-bottom: 1px $text-color solid;
+    }
+
+    &__list {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    &__item {
+        gap: 15px;
+
+        &--first {
+            padding-bottom: 8px;
+        }
+    }
+
+    &__title {
+        color: $second-title-color;
+        font-weight: 700;
+        font-style: bold;
+        line-height: 20px;
+    }
+
+    &__link {
+        color: $text-color;
+    }
+}

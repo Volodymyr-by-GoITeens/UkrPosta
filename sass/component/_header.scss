@@ -1,0 +1,20 @@
+.header {
+    padding-top: 25px;
+    background-color: $second-title-color;    
+
+    &__container {
+        display: flex;
+        padding: 0;
+        align-items: start;
+    }
+
+    &__list {
+        display: flex;
+        gap: 29.5px;
+    }
+
+    &__link {
+        color: $text-color;
+        line-height: 60px;
+    }
+}
