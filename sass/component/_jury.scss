@@ -1,0 +1,31 @@
+.jury {
+    padding: 110px 0;
+
+    &__headline {
+        @include big-title;
+    }
+
+    &__list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin-top: 60px;
+    }
+
+    &__button {
+        width: 370px;
+        height: 92px;
+        padding-left: 40px;
+        border-radius: 10px;
+        background-color: $second-title-color;
+        color: $text-color;
+        font-size: 20px;
+        font-weight: 700;
+        line-height: 32px;
+        text-align: left;
+
+        &:hover {
+            color: $title-color;
+        }
+    }
+}

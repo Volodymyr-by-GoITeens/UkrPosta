@@ -1,0 +1,33 @@
+.finance {
+    padding: 120px 0 80px;
+
+    &__headline {
+        @include big-title;
+    }
+
+    &__list {
+        display: flex;
+        gap: 30px;
+        margin-top: 30px;
+    }
+
+    &__item {
+        width: 270px;
+        height: 270px;
+    }
+
+    &__link {
+        display: block;
+        height: 100%;
+        padding: 30px;
+        border-radius: 10px;
+    }
+
+    &__title {
+        @include card-title;
+    }
+
+    &__follow-up {
+        @include more-link;
+    }
+}

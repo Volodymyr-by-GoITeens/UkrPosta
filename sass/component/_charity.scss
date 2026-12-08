@@ -1,0 +1,28 @@
+.charity {
+    padding-top: 100px;
+
+    &__container {
+        height: 220px;
+        padding: 52px 75px 0;
+        border-radius: 10px;
+        background-color: $main-bg-color;
+    }
+
+    &__headline {
+        @include card-title;
+    }
+
+    &__text {
+        @include text;
+        margin-top: 4px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    &__link {
+        display: inline-block;
+        margin-top: 8px;
+        font-weight: 700;
+    }
+}

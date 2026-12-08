@@ -1,0 +1,21 @@
+.business {
+    background-color: $contrast-color;
+    padding: 150px 0 180px;
+
+    &__headline {
+        @include big-title;
+        color: $bg-color;
+    }
+
+    &__text {
+        @include text;
+        margin-top: 30px;
+        color: $text-color;
+    }
+
+    &__button {
+        @include yellow-button;
+        width: 305px;
+        margin: 40px 0 0 15px;
+    }
+}

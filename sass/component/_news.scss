@@ -1,0 +1,56 @@
+.news {
+    padding-top: 130px;
+
+    &__headline {
+        @include big-title;
+    }
+
+    &__list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin-top: 30px;
+    }
+
+    &__item {
+        width: 570px;
+        height: 250px;
+    }
+
+    &__link {
+        display: block;
+        height: 100%;
+        padding: 30px;
+        border-radius: 10px;
+        background-color: $second-title-color;
+    }
+
+    &__top {
+        display: flex;
+        gap: 20px;
+    }
+
+    &__img {
+        border-radius: 50%;
+        flex-shrink: 0;
+        background-color: $main-bg-color;
+    }
+
+    &__date {
+        font-family: $second-font;
+        font-size: 14px;
+        color: $text-color;
+    }
+
+    &__title {
+        margin-top: 5px;
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 24px;
+    }
+
+    &__text {
+        @include text;
+        margin-top: 24px;
+    }
+}

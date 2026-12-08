@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ur">
+<html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,7 +12,9 @@
 <body>
     <header class="header">
         <div class="container header__container">
-            <a href="index.html"></a>
+            <a href="index.html" class="header__logo">
+                <img src="./images/logo.svg" alt="Укрпошта" width="186" height="50">
+            </a>
             <nav class="header__nav">
                 <ul class="header__list">
                     <li class="header__item">
@@ -46,19 +48,31 @@
                 <h1 class="hero__headline">Оформлюйте<br>передплату!</h1>
                 <p class="hero__text">Досхочу вибирайте й призи вигравайте</p>
                 <form action="" class="hero__form">
-                    <input type="number" name="" id="" placeholder="Введіть номер відправлення" class="hero_input">
+                    <input type="text" name="track" placeholder="Введіть номер відправлення" class="hero__input">
                     <ul class="hero__list">
                         <li class="hero__item">
-                            <button type="button" class="button">Розрахувати</button>
+                            <button type="button" class="hero__button">
+                                <img src="./images/icon-calc.svg" alt="" width="30" height="30">
+                                Розрахувати
+                            </button>
                         </li>
                         <li class="hero__item">
-                            <button type="button" class="button">Оформити</button>
+                            <button type="button" class="hero__button">
+                                <img src="./images/icon-box.svg" alt="" width="30" height="30">
+                                Оформити
+                            </button>
                         </li>
                         <li class="hero__item">
-                            <button type="button" class="button">Знайти індекс</button>
+                            <button type="button" class="hero__button">
+                                <img src="./images/icon-index.svg" alt="" width="30" height="30">
+                                Знайти індекс
+                            </button>
                         </li>
                         <li class="hero__item">
-                            <button type="button" class="button">Передплатити</button>
+                            <button type="button" class="hero__button">
+                                <img src="./images/icon-subscribe.svg" alt="" width="30" height="30">
+                                Передплатити
+                            </button>
                         </li>
                     </ul>
                 </form>
@@ -66,7 +80,8 @@
         </section>
         <section class="services">
             <div class="container services__container">
-                <h2 class="services__headline">Поштові<br>послуги</h2>
+                <div class="services__info">
+                    <h2 class="services__headline">Поштові<br>послуги</h2>
                 <p class="services__text">
                     Замовляйте доставку у найвіддаленіші куточки<br>
                     України, відправляйте й отримуйте посилки з<br>
@@ -76,6 +91,7 @@
                     Виберіть доставку, яка найкраще підійде вам<br>
                     за термінами пересилання і вартістю.
                 </p>
+                </div>
                 <ul class="services__list">
                     <li class="services__item">
                         <a href="#" class="services__link">
@@ -123,14 +139,14 @@
                     Продавайте товари за кордон через інтернет<br>
                     — нам довіряють 25 тисяч підприємців
                 </p>
-                <button type="button" class="">Перейти</button>
+                <button type="button" class="business__button">Перейти</button>
             </div>
         </section>
         <section class="charity">
             <div class="container charity__container">
                 <h3 class="charity__headline">Укрпошта надала благодійної та гуманітарної допомоги на понад 150 мільйонів<br>гривень</h3>
                 <p class="charity__text">У 2022 році, коли росія вдалася до повномасштабного вторгнення на територію нашої держави, Укрпошта, окрім основних…</p>
-                <a href="#">Докладніше ></a>
+                <a href="#" class="charity__link">Докладніше ></a>
             </div>
         </section>
         <section class="finance">
@@ -163,7 +179,7 @@
                 <h2 class="index__headline">Знайти індекс</h2>
                 <p class="index__text">Поштовий індекс — це код із 5 цифр, який допомагає пришвидшити сортування та доставку відправлень. Поштовий індекс мають всі відділення<br>Укрпошти та всі населені пункти України.</p>
                 <form action="" class="index__form">
-                    <input type="number" name="" id="" class="index__input">
+                    <input type="text" name="city" placeholder="Введіть назву населеного пункту" class="index__input">
                     <button type="submit" class="index__button">Знайти</button>
                 </form>
             </div>
@@ -172,7 +188,54 @@
             <div class="container news__container">
                 <h2 class="news__headline">Новини</h2>
                 <ul class="news__list">
-                    <li class="news__item"></li>
+                    <li class="news__item">
+                        <a href="#" class="news__link">
+                            <div class="news__top">
+                                <img src="./images/news-icon.png" alt="" class="news__img" width="100" height="100">
+                                <div>
+                                    <p class="news__date">06.11.2023</p>
+                                    <h3 class="news__title">Відновлення історичної назви міста Звягель</h3>
+                                </div>
+                            </div>
+                            <p class="news__text">09 листопада п.р. відбудеться погашення</p>
+                        </a>
+                    </li>
+                    <li class="news__item">
+                        <a href="#" class="news__link">
+                            <div class="news__top">
+                                <img src="./images/news-pin.png" alt="" class="news__img" width="100" height="100">
+                                <div>
+                                    <p class="news__date">03.11.2023</p>
+                                    <h3 class="news__title">У селі Архангельське на Херсонщині відкрили стаціонарне відділення Укрпошти</h3>
+                                </div>
+                            </div>
+                            <p class="news__text">Днями відновило свою роботу стаціонарне автоматизоване відділення Укрпошти в селищі Архангельське (74022)…</p>
+                        </a>
+                    </li>
+                    <li class="news__item">
+                        <a href="#" class="news__link">
+                            <div class="news__top">
+                                <img src="./images/news-pin.png" alt="" class="news__img" width="100" height="100">
+                                <div>
+                                    <p class="news__date">03.11.2023</p>
+                                    <h3 class="news__title">Укрпошта в Японії: українські марки на філателістичній виставці JAPEX2023</h3>
+                                </div>
+                            </div>
+                            <p class="news__text">Сьогодні відбулося урочисте відкриття Всеяпонської філателістичної виставки JAPEX2023 під загальною назвою…</p>
+                        </a>
+                    </li>
+                    <li class="news__item">
+                        <a href="#" class="news__link">
+                            <div class="news__top">
+                                <img src="./images/news-pin.png" alt="" class="news__img" width="100" height="100">
+                                <div>
+                                    <p class="news__date">03.11.2023</p>
+                                    <h3 class="news__title">Півтора року співпраці Укрпошти та Укрзалізниці: перевезено ≈15 млн відправлень та виплачено ≈170 млн грн…</h3>
+                                </div>
+                            </div>
+                            <p class="news__text">В Укрпошти й Укрзалізниці спільною є не лише основа «укр», а й проєкти, що реалізуються для підтримки українців та України. …</p>
+                        </a>
+                    </li>
                 </ul>
             </div>
         </section>
@@ -205,21 +268,29 @@
             <div class="container media__container">
                 <h2 class="media__headline">Онлайн-сервіси Укрпошти</h2>
                 <p class="media__text">Оформлюй, відправляй та відстежуй “на ходу”</p>
-                <h3 class="media__title">Чат-бот</h3>
+                <h3 class="media__title">Мобільний застосунок</h3>
                 <div class="media__wrap">
-                    <a href="#" class="media__donwload"></a>
-                    <a href="#" class="media__donwload"></a>
+                    <a href="#" class="media__download">
+                        <img src="./images/google-play.svg" alt="Google Play" width="170" height="50">
+                        <span class="media__download-text">Завантажити з</span>
+                    </a>
+                    <a href="#" class="media__download">
+                        <img src="./images/app-store.svg" alt="App Store" width="170" height="50">
+                        <span class="media__download-text">Завантажити з</span>
+                    </a>
                 </div>
                 <h3 class="media__title">Чат-бот</h3>
                 <div class="media__wrap media__wrap--social-media">
-                    <a href="#" class="media__link"></a>
+                    <a href="#" class="media__link"><img src="./images/telegram.png" alt="Telegram" width="37" height="38"></a>
+                    <a href="#" class="media__link"><img src="./images/viber.png" alt="Viber" width="37" height="38"></a>
+                    <a href="#" class="media__link"><img src="./images/facebook.png" alt="Facebook" width="37" height="38"></a>
                 </div>
             </div>
         </section>
     </main>
     <footer class="footer">
         <div class="container footer__container">
-            <ul class="footer__list"> <!-- 1st list -->
+            <ul class="footer__list">
                 <li class="footer__item footer__item--first">
                     <h3 class="footer__title">Загальна інформація</h3>
                 </li>
@@ -266,7 +337,7 @@
                     <a href="#" class="footer__link">Контакт-центр</a>
                 </li>
             </ul>
-            <ul class="footer__list"> <!-- 2nd list -->
+            <ul class="footer__list">
                 <li class="footer__item footer__item--first">
                     <h3 class="footer__title">Поштові послуги</h3>
                 </li>
@@ -295,7 +366,7 @@
                     <a href="#" class="footer__link">Розрахунок вартості</a>
                 </li>
             </ul>
-            <ul class="footer__list"> <!-- 3rd list -->
+            <ul class="footer__list">
                 <li class="footer__item footer__item--first">
                     <h3 class="footer__title">Фінансові послуги</h3>
                 </li>
@@ -324,7 +395,7 @@
                     <a href="#" class="footer__link">Валютно-обмінні операції</a>
                 </li>
             </ul>
-            <ul class="footer__list"> <!-- 4th list -->
+            <ul class="footer__list">
                 <li class="footer__item footer__item--first">
                     <h3 class="footer__title">Інше</h3>
                 </li>

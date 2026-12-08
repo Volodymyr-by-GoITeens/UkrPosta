@@ -17,4 +17,13 @@ body {
 
 button {
     cursor: pointer;
+    font-family: $main-font;
+}
+
+img {
+    display: block;
+}
+
+a {
+    color: inherit;
 }

@@ -1,0 +1,53 @@
+.services {
+    padding: 100px 0;
+
+    &__container {
+        display: flex;
+        gap: 30px;
+    }
+
+    &__info {
+        width: 370px;
+    }
+
+    &__headline {
+        @include big-title;
+        margin-top: 30px;
+    }
+
+    &__text {
+        @include text;
+        margin-top: 10px;
+
+        &:first-of-type {
+            margin-top: 30px;
+        }
+    }
+
+    &__list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        width: 770px;
+    }
+
+    &__item {
+        width: 370px;
+        height: 180px;
+    }
+
+    &__link {
+        display: block;
+        height: 100%;
+        padding: 30px;
+        border-radius: 10px;
+    }
+
+    &__title {
+        @include card-title;
+    }
+
+    &__follow-up {
+        @include more-link;
+    }
+}

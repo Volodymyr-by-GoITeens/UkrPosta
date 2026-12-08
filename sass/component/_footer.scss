@@ -1,34 +1,38 @@
 .footer {
     background-color: $contrast-bg-color;
-    padding: 100px 0 108px;
-    
+    padding: 100px 0 107px;
+
     &__container {
         display: flex;
+        padding-bottom: 51px;
         border-bottom: 1px $text-color solid;
     }
 
     &__list {
         display: flex;
         flex-direction: column;
-        justify-content: space-between;
+        gap: 10px;
+        width: 300px;
+        flex-shrink: 0;
     }
 
     &__item {
-        gap: 15px;
-
         &--first {
-            padding-bottom: 8px;
+            margin-bottom: 10px;
         }
     }
 
     &__title {
         color: $second-title-color;
         font-weight: 700;
-        font-style: bold;
         line-height: 20px;
     }
 
     &__link {
         color: $text-color;
+
+        &:hover {
+            color: $second-title-color;
+        }
     }
 }

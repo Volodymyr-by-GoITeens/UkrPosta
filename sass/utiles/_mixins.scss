@@ -1,0 +1,33 @@
+@mixin big-title {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 60px;
+}
+
+@mixin text {
+    font-family: $second-font;
+    font-size: 16px;
+    line-height: 30px;
+}
+
+@mixin card-title {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+}
+
+@mixin more-link {
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+}
+
+@mixin yellow-button {
+    background-color: $main-bg-color;
+    border-radius: 10px;
+    color: $title-color;
+    font-size: 20px;
+    font-weight: 700;
+    height: 80px;
+}
