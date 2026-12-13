@@ -17,5 +17,9 @@
         @include yellow-button;
         width: 305px;
         margin: 40px 0 0 15px;
+
+        &:hover {
+            background-color: $main-color;
+        }
     }
 }

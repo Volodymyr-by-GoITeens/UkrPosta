@@ -27,5 +27,10 @@
         &:hover {
             color: $title-color;
         }
+
+        &--active {
+            color: $title-color;
+            background-color: $main-bg-color;
+        }
     }
 }

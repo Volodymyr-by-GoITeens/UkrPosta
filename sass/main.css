@@ -135,6 +135,7 @@ a {
   line-height: 30px;
 }
 .hero__form {
+  position: relative;
   margin-top: 93px;
 }
 .hero__input {
@@ -152,6 +153,9 @@ a {
 }
 .hero__input::placeholder {
   color: #757575;
+}
+.hero__input--error {
+  border: 1px solid #E53935;
 }
 .hero__list {
   display: flex;
@@ -176,6 +180,18 @@ a {
   line-height: 20px;
 }
 .hero__button:hover {
+  color: #0E2F4B;
+}
+.hero__button--active {
+  color: #FFF;
+  background-color: #0E2F4B;
+}
+.hero__message {
+  position: absolute;
+  top: 76px;
+  left: 30px;
+  font-size: 14px;
+  line-height: 20px;
   color: #0E2F4B;
 }
 
@@ -258,6 +274,9 @@ a {
   height: 80px;
   width: 305px;
   margin: 40px 0 0 15px;
+}
+.business__button:hover {
+  background-color: #FEC524;
 }
 
 .charity {
@@ -346,6 +365,7 @@ a {
   align-items: center;
   gap: 11px;
   margin-top: 76px;
+  position: relative;
 }
 .index__input {
   width: 506px;
@@ -363,6 +383,9 @@ a {
 .index__input::placeholder {
   color: #6C757D;
 }
+.index__input--error {
+  border-color: #E53935;
+}
 .index__button {
   background-color: #FDC13D;
   border-radius: 10px;
@@ -371,6 +394,15 @@ a {
   font-weight: 700;
   height: 80px;
   width: 249px;
+}
+.index__button:hover {
+  background-color: #FEC524;
+}
+.index__message {
+  position: absolute;
+  top: 100px;
+  left: 0;
+  color: #F8F8F8;
 }
 
 .news {
@@ -453,6 +485,10 @@ a {
 }
 .jury__button:hover {
   color: #0E2F4B;
+}
+.jury__button--active {
+  color: #0E2F4B;
+  background-color: #FDC13D;
 }
 
 .media {
